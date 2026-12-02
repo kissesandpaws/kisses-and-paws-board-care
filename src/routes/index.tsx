@@ -27,7 +27,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Boutique dog grooming and boarding in West Miami, FL 33144. Cage-free, unhurried care, especially experienced with small breeds. Rated 5.0 on Google with 160 reviews.",
+          "Boutique dog grooming and boarding in West Miami, FL 33144. Cage-free, unhurried care, especially experienced with small breeds. Rated 5.0 on Google with 166 reviews.",
       },
       {
         property: "og:title",
@@ -77,7 +77,7 @@ export const Route = createFileRoute("/")({
           aggregateRating: {
             "@type": "AggregateRating",
             ratingValue: "5.0",
-            reviewCount: "160",
+            reviewCount: "166",
           },
           hasOfferCatalog: {
             "@type": "OfferCatalog",
@@ -171,22 +171,22 @@ const services = [
 
 const reviews = [
   {
-    initial: "C",
-    name: "Carolina Ganan",
-    meta: "Google · 5 days ago",
-    text: "Great experience! I’m so glad I brought my Morkie here. Very welcoming staff, and I felt very comfortable leaving her there. Full grooming was very thorough",
-  },
-  {
     initial: "A",
-    name: "Anika McKelvey",
-    meta: "Google · a week ago",
-    text: "My Ollie is always happy because he jumps out of the car and runs to their door. Their boarding is exceptional because they are always communicating with text messages and pictures to show me how happy my pup is.",
+    name: "Alex Daly",
+    meta: "Google · a day ago",
+    text: "I love this place! Kisses and Paws genuinely cares about our pup Charlie and that means the world to me!",
   },
   {
-    initial: "G",
-    name: "Gabriela Barrios",
+    initial: "P",
+    name: "Paul Vega",
+    meta: "Google · a week ago",
+    text: "From the very beginning, the team was incredibly kind, patient, professional, and reassuring. They immediately made us feel comfortable and confident that Bohdi was in great hands.",
+  },
+  {
+    initial: "D",
+    name: "Danya Poles",
     meta: "Google · 2 weeks ago",
-    text: "I have left my Swiss Shepherd with them a few times since he was a puppy and they are the only facility where I am 100% sure my dog will be treated as is treated at home. With love, respect and care.",
+    text: "Very experienced team! Really loved the result and how lovely and patient they are. The best part is the daycare space so your doggy can play or rest in an open space while waiting for their turn. Pickup and drop off available which is AMAZING!!",
   },
 ];
 
@@ -258,7 +258,7 @@ function Index() {
               >
                 <span className="font-bold tracking-widest text-crimson">★★★★★</span>
                 <span className="text-xs font-semibold text-accent-foreground">
-                  5.0 · 160 reviews on Google
+                  5.0 · 166 reviews on Google
                 </span>
               </a>
               <h1 className="font-display text-5xl leading-[1.03] md:text-6xl">
@@ -398,7 +398,7 @@ function Index() {
             <div className="mb-10 text-center">
               <p className="mb-2 text-xs font-bold uppercase tracking-[0.2em] text-primary">
                 <a href={GOOGLE_REVIEWS} target="_blank" rel="noreferrer" className="hover:underline">
-                  5.0 on Google · 160 reviews
+                  5.0 on Google · 166 reviews
                 </a>
               </p>
               <h2 className="font-display text-3xl md:text-4xl">Real words, happy tails</h2>
