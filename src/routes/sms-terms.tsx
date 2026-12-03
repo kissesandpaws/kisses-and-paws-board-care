@@ -35,11 +35,13 @@ function SmsTermsPage() {
       <Section title="Program description">
         <p>
           {BUSINESS_NAME} sends the following text messages (SMS) to customers who have opted in:
-          appointment confirmations, secure payment links, pickup and delivery updates when our
-          driver is on the way, and customer-service messages, including replies to questions you
-          text us. Some messages are sent automatically by our scheduling system; others are written
-          by our staff, who may write in English or Spanish. This is a customer care and
-          transactional program. We do not send marketing or promotional text messages.
+          appointment confirmations, secure payment links, appointment updates (reminders,
+          cancellations, schedule changes and bookings made by our staff), pack balance updates
+          after a visit, pickup and delivery updates when our driver is on the way, and
+          customer-service messages, including replies to questions you text us. Some messages are
+          sent automatically by our scheduling system; others are written by our staff, who may
+          write in English or Spanish. This is a customer care and transactional program. We do not
+          send marketing or promotional text messages.
         </p>
       </Section>
 
@@ -52,7 +54,9 @@ function SmsTermsPage() {
           </a>
           . Checking the box enrolls you in appointment confirmations and secure payment links only.
           You may also opt in in person: when you sign our client file at our office, our staff
-          records your consent to pickup and delivery updates and customer-service messages. See{" "}
+          records your consent to appointment updates (reminders, cancellations, schedule changes
+          and bookings made by our staff), pack balance updates, pickup and delivery updates and
+          customer-service messages. See{" "}
           <Link to="/sms-opt-in" className="underline">
             how the opt-in works, with a screenshot
           </Link>

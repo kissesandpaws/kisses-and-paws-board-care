@@ -30,9 +30,10 @@ function SmsOptInPage() {
       <p>
         {BUSINESS_NAME} sends appointment confirmations and secure payment links by text, only to
         customers who ask for them. Customers opt in with the optional consent checkbox in our
-        online booking form. Pickup and delivery updates and customer-service text messages require
-        a separate consent, given in person (see the section below). A customer who texts us first
-        receives replies to that conversation only.
+        online booking form. Appointment updates (reminders, cancellations, schedule changes and
+        bookings made by our staff), pack balance updates, pickup and delivery updates and
+        customer-service text messages require a separate consent, given in person (see the section
+        below). A customer who texts us first receives replies to that conversation only.
       </p>
 
       <Section title="Step 1: Start a booking">
@@ -85,13 +86,15 @@ function SmsOptInPage() {
         </p>
       </Section>
 
-      <Section title="Pickup, delivery and customer-service texts (in person)">
+      <Section title="Appointment updates, pickup, delivery and customer-service texts (in person)">
         <p>
           Customers may also opt in in person. When a customer signs our client file at our office,
-          our staff records their consent to receive pickup and delivery updates (for example, when
-          our driver is on the way to pick up their pet or bring their pet home) and
-          customer-service messages. The customer can decline, and can leave the program at any time
-          by replying STOP. The same frequency limit, rates and HELP and STOP instructions apply.
+          our staff records their consent to receive appointment updates (reminders, cancellations,
+          schedule changes and bookings made by our staff), pack balance updates, pickup and
+          delivery updates (for example, when our driver is on the way to pick up their pet or bring
+          their pet home) and customer-service messages. The customer can decline, and can leave the
+          program at any time by replying STOP. The same frequency limit, rates and HELP and STOP
+          instructions apply.
         </p>
         <p>
           No mobile information will be shared with third parties or affiliates for marketing or

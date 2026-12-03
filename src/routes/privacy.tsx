@@ -62,10 +62,10 @@ function PrivacyPage() {
 
       <Section title="How we use your information">
         <p>
-          We use your information to schedule and confirm appointments, send payment links and
-          pickup and delivery updates, answer your questions, and provide our grooming, bathing,
-          dental, daycare, boarding and transportation services. We do not use your information for
-          any purpose you have not agreed to.
+          We use your information to schedule and confirm appointments, send payment links,
+          appointment updates, pack balance updates and pickup and delivery updates, answer your
+          questions, and provide our grooming, bathing, dental, daycare, boarding and transportation
+          services. We do not use your information for any purpose you have not agreed to.
         </p>
       </Section>
 
@@ -73,10 +73,12 @@ function PrivacyPage() {
         <p>
           With your express consent, we send appointment confirmations and secure payment links by
           text message to the mobile number you provide when you check the consent box at booking.
-          With separate consent given in person when you sign our client file, we also send pickup
-          and delivery updates and customer-service messages to the mobile number on your client
-          file. If you text us first, we may reply to your conversation. Consent to receive text
-          messages is not a condition of purchasing any service.
+          With separate consent given in person when you sign our client file, we also send
+          appointment updates (reminders, cancellations, schedule changes and bookings made by our
+          staff), pack balance updates, pickup and delivery updates and customer-service messages to
+          the mobile number on your client file. If you text us first, we may reply to your
+          conversation. Consent to receive text messages is not a condition of purchasing any
+          service.
         </p>
         <ul className="ml-5 list-disc space-y-1">
           <li>
